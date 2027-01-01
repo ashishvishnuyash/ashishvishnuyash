@@ -16,7 +16,7 @@ Building AI systems, developer tools, and experimental technologies.
 # 🚀 About Me
 
 * 🧠 Building **AI-powered products**
-* ⚡ Creator of **Uma Programming Language**
+* ⚡ Creator of **melody Programming Language**
 * 📊 Working on **StockWhisperer AI**
 * 🛠 Backend developer using **FastAPI & Python**
 * 🤖 Exploring **Machine Learning & Agentic Systems**
